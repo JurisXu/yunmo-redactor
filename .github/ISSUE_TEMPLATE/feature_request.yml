@@ -1,0 +1,15 @@
+name: 功能建议 / Feature request
+description: 希望增加或改进的功能
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题
+      description: 描述实际工作场景，而不是具体实现。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的做法

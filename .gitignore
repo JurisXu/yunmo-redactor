@@ -1,0 +1,45 @@
+# ---- Python / tooling ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# ---- Windows installer build output ----
+downloads/
+*.exe
+*.zip
+*.7z
+
+# ---- Never commit documents, OCR output or local state ----
+# Real case files and their derivatives must stay on the local machine.
+.redaction-project/
+.runtime/
+.test-data/
+artifacts/
+outputs/
+exports/
+sources/
+work/
+models/
+*.pdf
+*.docx
+*.doc
+*.tif
+*.tiff
+*.json
+*.jsonl
+*.csv
+*.log
+*.db
+*.sqlite*
+*.lnk
+
+# ---- Secrets ----
+.env*
+*.key
+*.pem
+config.local.*

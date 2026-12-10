@@ -1,0 +1,41 @@
+# Project metadata and tool configuration.
+# This is a desktop application, not a library; see docs/development.md to run from source.
+
+[project]
+name = "yunmo-redactor"
+version = "2.2.1"
+description = "Offline redaction assistant for Chinese legal documents: consistent pseudonyms across DOCX/TXT contracts with human review."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "JurisXu" }]
+keywords = ["redaction", "anonymization", "pseudonymization", "legal", "docx", "chinese", "offline"]
+classifiers = [
+  "Environment :: Win32 (MS Windows)",
+  "Environment :: MacOS X",
+  "Natural Language :: Chinese (Simplified)",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business",
+]
+dependencies = [
+  "pdfplumber>=0.11.0",
+  "python-docx>=1.1.0",
+  "lxml>=5.0",
+  "requests>=2.31.0",
+  "PyYAML>=6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/JurisXu/yunmo-redactor"
+Download = "https://github.com/JurisXu/yunmo-redactor/releases/latest"
+Issues = "https://github.com/JurisXu/yunmo-redactor/issues"
+Changelog = "https://github.com/JurisXu/yunmo-redactor/blob/main/CHANGELOG.md"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+# Correctness checks enforced in CI: syntax errors and undefined names.
+select = ["E9", "F63", "F7", "F82"]

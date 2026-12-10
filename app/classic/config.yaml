@@ -1,0 +1,6 @@
+# Fresh public defaults; never copied from a private project.
+mode: pseudonym
+enable_ner: false
+enable_llm: false
+enable_addr: false
+enable_amount: false

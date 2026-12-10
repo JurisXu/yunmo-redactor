@@ -1,0 +1,42 @@
+name: 问题反馈 / Bug report
+description: 安装、识别、脱敏或导出时遇到的问题
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **请勿上传真实文书、实体映射、截图或含个人路径的日志。** 请用自己制作的虚构样本复现问题。
+  - type: input
+    id: version
+    attributes:
+      label: 程序版本
+      placeholder: 例如 2.2.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: 操作系统
+      placeholder: 例如 Windows 11 23H2 x64 / macOS 15
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题环节
+      options: [安装 / 启动, 实体识别, 人工确认, 脱敏输出, 检查 / 导出, 映射还原, 其他]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: 1. … 2. … 3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果与实际结果
+    validations:
+      required: true
