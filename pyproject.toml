@@ -7,7 +7,7 @@ version = "2.2.1"
 description = "Offline redaction assistant for Chinese legal documents: consistent pseudonyms across DOCX/TXT contracts with human review."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "AGPL-3.0-only"
+license = "LicenseRef-PolyForm-Noncommercial-1.0.0"
 license-files = ["LICENSE"]
 authors = [{ name = "JurisXu" }]
 keywords = ["redaction", "anonymization", "pseudonymization", "legal", "docx", "chinese", "offline"]

@@ -11,4 +11,4 @@ Automatic detection can miss things: always review output before sharing. Images
 
 The user interface is in Simplified Chinese. See the [Chinese README](README.md) and [docs/development.md](docs/development.md).
 
-License: [GNU AGPL-3.0](LICENSE). Third-party components: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+License: [PolyForm Noncommercial 1.0.0](LICENSE) — source-available; commercial use requires written permission. Third-party components: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

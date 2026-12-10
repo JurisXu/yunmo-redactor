@@ -6,7 +6,7 @@
 
 ### 变更
 
-- 以 GNU AGPL-3.0 许可发布源码。
+- 以 PolyForm Noncommercial License 1.0.0 许可发布源码（源码可见、禁止商用）。
 - 仓库结构整理：入口改为 `yunmo_redactor.pyw` / `yunmo_redactor_classic.pyw`；脱敏引擎与经典版界面移至 `app/classic/`；Windows 脚本移入 `scripts/windows/`；文档统一放在 `docs/`。
 - Mac 试用包改由 GitHub Releases 提供，不再存放在源码仓库中。
 - 新增 GitHub Actions 持续集成（Linux / Windows）、Issue 与 PR 模板、贡献指南和安全说明。

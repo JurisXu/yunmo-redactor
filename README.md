@@ -9,7 +9,8 @@
 [![最新版本](https://img.shields.io/github/v/release/JurisXu/yunmo-redactor?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC)](https://github.com/JurisXu/yunmo-redactor/releases/latest)
 [![CI](https://github.com/JurisXu/yunmo-redactor/actions/workflows/ci.yml/badge.svg)](https://github.com/JurisXu/yunmo-redactor/actions/workflows/ci.yml)
 ![平台](https://img.shields.io/badge/Windows%20%7C%20macOS-Python%203.12-0078D6)
-[![许可](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
+[![许可](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange)](LICENSE)
+![商用](https://img.shields.io/badge/%E5%95%86%E4%B8%9A%E4%BD%BF%E7%94%A8-%E9%9C%80%E4%B9%A6%E9%9D%A2%E6%8E%88%E6%9D%83-c43d3d)
 
 ### [⬇ 下载最新版本（v2.2.1）](https://github.com/JurisXu/yunmo-redactor/releases/latest)
 
@@ -70,4 +71,8 @@ docs/                 使用、隐私、Mac、开发文档
 
 ## 许可
 
-本项目以 [GNU AGPL-3.0](LICENSE) 许可发布。你可以自由使用、修改和分发；分发修改版本（包括通过网络向他人提供服务）时，须以同一许可公开相应源码。第三方组件见 [第三方声明](THIRD_PARTY_NOTICES.md)。
+本项目以 [PolyForm Noncommercial License 1.0.0](LICENSE) 发布：**源码可见，禁止商用**，不属于 OSI 定义的开源软件。
+
+个人学习、研究、试用与评估，以及非营利机构、学校、公共研究机构和政府部门用于非商业目的，不受限制；任何以营利为目的的使用（**包括在律所、公司等营利主体内部用于业务办理**）、放入收费产品或收费服务、作为 SaaS 对外提供，均须事先取得书面授权。授权请通过 [Issues](https://github.com/JurisXu/yunmo-redactor/issues) 联系并说明用途。
+
+第三方组件见 [第三方声明](THIRD_PARTY_NOTICES.md)。
